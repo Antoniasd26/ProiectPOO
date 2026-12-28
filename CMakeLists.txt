@@ -130,7 +130,15 @@ FetchContent_MakeAvailable(googletest)
 ###############################################################################
 
 # NOTE: update executable name in .github/workflows/cmake.yml:25 when changing name here
-add_executable(${MAIN_EXECUTABLE_NAME} main.cpp ${SOURCES})
+add_executable(${MAIN_EXECUTABLE_NAME} main.cpp ${SOURCES}
+        src/test.cpp
+        include/test.h
+        src/aplicatie.cpp
+        include/aplicatie.h
+        src/meniu.cpp
+        include/meniu.h
+        src/continut.cpp
+        include/continut.h)
 
 # NOTE: Add all defined targets (e.g. executables, libraries, etc. )
 # NOTE: RUN_SANITIZERS is optional, if it's not present it will default to true

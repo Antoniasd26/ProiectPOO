@@ -1,10 +1,13 @@
 #include <iostream>
 #include <array>
 
+#include "aplicatie.h"
+#include "test.h"
+
 int main() {
-    std::cout << "Hello, world!\n";
-    std::array<int, 100> v{};
-    int nr;
+    ///std::cout << "Hello, world!\n";
+   /// std::array<int, 100> v{};
+   /* int nr;
     std::cout << "Introduceți nr: ";
     /////////////////////////////////////////////////////////////////////////
     /// Observație: dacă aveți nevoie să citiți date de intrare de la tastatură,
@@ -44,5 +47,8 @@ int main() {
     /// std::ifstream fis("date.txt");
     /// for(int i = 0; i < nr2; ++i)
     ///     fis >> v2[i];
+    test T;
+    T.f();*/
+    auto A=aplicatie::instanta();
     return 0;
 }
